@@ -1,7 +1,7 @@
 # Bảng Tiến Độ Ôn Thi DSA (Mục tiêu 05/12: 2–3 AC)
 
-## Tiến độ: `[████████░░░░░░░░░░░░]` **40.5%** (17/42 bài)
-- **Bài tiếp theo cần làm:** #18 `DSA01002` — TẬP CON KẾ TIẾP
+## Tiến độ: `[█████████░░░░░░░░░░░]` **42.9%** (18/42 bài)
+- **Bài tiếp theo cần làm:** #19 `DSA01003` — HOÁN VỊ KẾ TIẾP
 
 | # | Xong | Mã bài | Tên bài trên Code PTIT | Chủ đề | Ngày AC |
 | :-: | :-: | :--- | :--- | :--- | :-: |
@@ -22,7 +22,7 @@
 | 15 | ✅ | [DSA03005](https://code.ptit.edu.vn/submit/DSA03005) | CHIA MẢNG THÀNH HAI MẢNG CON CÓ TỔNG LỚN NHẤT | 2. Tham lam | 18/11 |
 | 16 | ✅ | [DSA03008](https://code.ptit.edu.vn/submit/DSA03008) | SẮP XẾP CÔNG VIỆC 1 | 2. Tham lam | 19/11 |
 | 17 | ✅ | [DSA01001](https://code.ptit.edu.vn/submit/DSA01001) | XÂU NHỊ PHÂN KẾ TIẾP | 3. Sinh & Quay lui | 27/11 |
-| 18 | ⬜ | [DSA01002](https://code.ptit.edu.vn/submit/DSA01002) | TẬP CON KẾ TIẾP | 3. Sinh & Quay lui | — |
+| 18 | ✅ | [DSA01002](https://code.ptit.edu.vn/submit/DSA01002) | TẬP CON KẾ TIẾP | 3. Sinh & Quay lui | 28/11 |
 | 19 | ⬜ | [DSA01003](https://code.ptit.edu.vn/submit/DSA01003) | HOÁN VỊ KẾ TIẾP | 3. Sinh & Quay lui | — |
 | 20 | ⬜ | [DSA01004](https://code.ptit.edu.vn/submit/DSA01004) | SINH TỔ HỢP | 3. Sinh & Quay lui | — |
 | 21 | ⬜ | [DSA01005](https://code.ptit.edu.vn/submit/DSA01005) | SINH HOÁN VỊ | 3. Sinh & Quay lui | — |
