@@ -1,7 +1,7 @@
 # Bảng Tiến Độ Ôn Thi DSA (Mục tiêu 05/12: 2–3 AC)
 
-## Tiến độ: `[██████████░░░░░░░░░░]` **52.4%** (22/42 bài)
-- **Bài tiếp theo cần làm:** #23 `DSA01008` — XÂU NHỊ PHÂN CÓ K BIT 1
+## Tiến độ: `[███████████░░░░░░░░░]` **54.8%** (23/42 bài)
+- **Bài tiếp theo cần làm:** #24 `DSA02001` — DÃY SỐ 1
 
 | # | Xong | Mã bài | Tên bài trên Code PTIT | Chủ đề | Ngày AC |
 | :-: | :-: | :--- | :--- | :--- | :-: |
@@ -27,7 +27,7 @@
 | 20 | ✅ | [DSA01004](https://code.ptit.edu.vn/submit/DSA01004) | SINH TỔ HỢP | 3. Sinh & Quay lui | 30/11 |
 | 21 | ✅ | [DSA01005](https://code.ptit.edu.vn/submit/DSA01005) | SINH HOÁN VỊ | 3. Sinh & Quay lui | 01/12 |
 | 22 | ✅ | [DSA01007](https://code.ptit.edu.vn/submit/DSA01007) | XÂU AB CÓ ĐỘ DÀI N | 3. Sinh & Quay lui | 02/12 |
-| 23 | ⬜ | [DSA01008](https://code.ptit.edu.vn/submit/DSA01008) | XÂU NHỊ PHÂN CÓ K BIT 1 | 3. Sinh & Quay lui | — |
+| 23 | ✅ | [DSA01008](https://code.ptit.edu.vn/submit/DSA01008) | XÂU NHỊ PHÂN CÓ K BIT 1 | 3. Sinh & Quay lui | 03/12 |
 | 24 | ⬜ | [DSA02001](https://code.ptit.edu.vn/submit/DSA02001) | DÃY SỐ 1 | 3. Sinh & Quay lui | — |
 | 25 | ⬜ | [DSA02003](https://code.ptit.edu.vn/submit/DSA02003) | DI CHUYỂN TRONG MÊ CUNG 1 | 3. Sinh & Quay lui | — |
 | 26 | ⬜ | [DSA02006](https://code.ptit.edu.vn/submit/DSA02006) | DÃY CON TỔNG BẰNG K | 3. Sinh & Quay lui | — |
