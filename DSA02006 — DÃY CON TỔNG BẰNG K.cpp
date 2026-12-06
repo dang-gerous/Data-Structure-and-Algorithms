@@ -41,7 +41,7 @@ using namespace std;
 int n, k;
 vector<int> a(15);
 vector<int> cur;
-bool found = false;
+bool found;
 
 void Try(int start, int curSum) {
   if (curSum == k) {
@@ -55,7 +55,8 @@ void Try(int start, int curSum) {
     cout << "] ";
     return;
   }
-  if (start == n || curSum > k) return;
+  if (start == n || curSum > k)
+    return;
 
   for (int i = start; i < n; i++) {
     if (curSum + a[i] <= k) {
@@ -68,13 +69,16 @@ void Try(int start, int curSum) {
 
 void solve() {
   // Tự code lời giải của bạn tại đây:
+  found = false;
+  cur.clear();
   cin >> n >> k;
   for (int i = 0; i < n; i++)
     cin >> a[i];
   sort(a.begin(), a.begin() + n);
   Try(0, 0);
-  if(!found) cout << -1;
-  cout <<"\n";
+  if (!found)
+    cout << -1;
+  cout << "\n";
 }
 
 int main() {
