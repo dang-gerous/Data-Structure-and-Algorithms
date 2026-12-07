@@ -1,7 +1,7 @@
 # Bảng Tiến Độ Ôn Thi DSA (Mục tiêu 05/12: 2–3 AC)
 
-## Tiến độ: `[█████████████░░░░░░░]` **64.3%** (27/42 bài)
-- **Bài tiếp theo cần làm:** #28 `DSA02016` — SẮP XẾP QUÂN HẬU 1
+## Tiến độ: `[█████████████░░░░░░░]` **66.7%** (28/42 bài)
+- **Bài tiếp theo cần làm:** #29 `DSA07001` — NGĂN XẾP 1
 
 | # | Xong | Mã bài | Tên bài trên Code PTIT | Chủ đề | Ngày AC |
 | :-: | :-: | :--- | :--- | :--- | :-: |
@@ -32,7 +32,7 @@
 | 25 | ✅ | [DSA02003](https://code.ptit.edu.vn/submit/DSA02003) | DI CHUYỂN TRONG MÊ CUNG 1 | 3. Sinh & Quay lui | 04/12 |
 | 26 | ✅ | [DSA02006](https://code.ptit.edu.vn/submit/DSA02006) | DÃY CON TỔNG BẰNG K | 3. Sinh & Quay lui | 06/12 |
 | 27 | ✅ | [DSA02012](https://code.ptit.edu.vn/submit/DSA02012) | DI CHUYỂN TRONG MA TRẬN | 3. Sinh & Quay lui | 07/12 |
-| 28 | ⬜ | [DSA02016](https://code.ptit.edu.vn/submit/DSA02016) | SẮP XẾP QUÂN HẬU 1 | 3. Sinh & Quay lui | — |
+| 28 | ✅ | [DSA02016](https://code.ptit.edu.vn/submit/DSA02016) | SẮP XẾP QUÂN HẬU 1 | 3. Sinh & Quay lui | 07/12 |
 | 29 | ⬜ | [DSA07001](https://code.ptit.edu.vn/submit/DSA07001) | NGĂN XẾP 1 | 4. Stack & Queue | — |
 | 30 | ⬜ | [DSA07002](https://code.ptit.edu.vn/submit/DSA07002) | NGĂN XẾP 2 | 4. Stack & Queue | — |
 | 31 | ⬜ | [DSA07110](https://code.ptit.edu.vn/submit/DSA07110) | KIỂM TRA DÃY NGOẶC ĐÚNG | 4. Stack & Queue | — |
