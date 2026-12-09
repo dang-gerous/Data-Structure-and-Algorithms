@@ -36,29 +36,30 @@
 #include <string>
 #include <vector>
 using namespace std;
+
 string s;
-bool used[15];
-string cur;
+int used[15];
+string curr;
 
 void Try(int i) {
   if (i == s.size()) {
-    cout << cur << " ";
+    cout << curr << " ";
     return;
   }
   for (int j = 0; j < s.size(); j++) {
     if (!used[j]) {
       used[j] = true;
-      cur[i] = s[j];
+      curr[i] = s[j];
       Try(i + 1);
       used[j] = false;
     }
   }
 }
+
 void solve() {
-  // Tự code lời giải Backtracking của bạn tại đây:
   cin >> s;
-  cur.resize(s.size());
   memset(used, false, sizeof(used));
+  curr.resize(s.size());
   Try(0);
   cout << "\n";
 }
