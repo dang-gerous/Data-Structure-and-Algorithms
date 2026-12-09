@@ -31,23 +31,35 @@
  * Tự gõ lời giải bên dưới rồi bấm Cmd + S -> Cmd + Shift + B!
  */
 
-#include <algorithm>
 #include <cstring>
 #include <iostream>
 #include <string>
 #include <vector>
 using namespace std;
+string s;
+bool used[15];
+string cur;
 
+void Try(int i) {
+  if (i == s.size()) {
+    cout << cur << " ";
+    return;
+  }
+  for (int j = 0; j < s.size(); j++) {
+    if (!used[j]) {
+      used[j] = true;
+      cur[i] = s[j];
+      Try(i + 1);
+      used[j] = false;
+    }
+  }
+}
 void solve() {
-  string s;
+  // Tự code lời giải Backtracking của bạn tại đây:
   cin >> s;
-  sort(s.begin(), s.end());
-  bool first = true; 
-  do {
-    if(!first) cout << " ";
-    first = false;
-    cout << s; 
-  } while (next_permutation(s.begin(), s.end()));
+  cur.resize(s.size());
+  memset(used, false, sizeof(used));
+  Try(0);
   cout << "\n";
 }
 
