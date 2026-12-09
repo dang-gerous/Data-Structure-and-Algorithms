@@ -31,36 +31,23 @@
  * Tự gõ lời giải bên dưới rồi bấm Cmd + S -> Cmd + Shift + B!
  */
 
+#include <algorithm>
 #include <cstring>
 #include <iostream>
 #include <string>
 #include <vector>
 using namespace std;
 
-string s;
-int used[15];
-string curr;
-
-void Try(int i) {
-  if (i == s.size()) {
-    cout << curr << " ";
-    return;
-  }
-  for (int j = 0; j < s.size(); j++) {
-    if (!used[j]) {
-      used[j] = true;
-      curr[i] = s[j];
-      Try(i + 1);
-      used[j] = false;
-    }
-  }
-}
-
 void solve() {
+  string s;
   cin >> s;
-  memset(used, false, sizeof(used));
-  curr.resize(s.size());
-  Try(0);
+  sort(s.begin(), s.end());
+  bool first = true; 
+  do {
+    if(!first) cout << " ";
+    first = false;
+    cout << s; 
+  } while (next_permutation(s.begin(), s.end()));
   cout << "\n";
 }
 
