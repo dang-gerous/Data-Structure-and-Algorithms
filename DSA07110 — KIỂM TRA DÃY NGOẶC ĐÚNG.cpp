@@ -33,33 +33,31 @@ using namespace std;
 
 void solve() {
   // Tự code lời giải của bạn tại đây:
-  string s;
-  cin >> s;
-  stack<char> st;
-  for (int i = 0; i < s.size(); i++) {
-    if (s[i] == '[' || s[i] == '{' || s[i] == '(') {
-      st.push(s[i]);
-    } else {
-      if (st.empty()) {
-        cout << "NO\n";
-        return;
+    string s; 
+    cin >> s; 
+    stack<char> st; 
+    for(int i = 0; i < s.size(); i++) {
+      if(s[i] == '(' || s[i] == '[' || s[i] == '{') {
+          st.push(s[i]);
       } else {
-        char t = st.top();
-        if (t == '(' && s[i] == ')' || t == '[' && s[i] == ']' ||
-            t == '{' && s[i] == '}') {
-          st.pop();
+        if(st.empty()) { 
+          cout << "NO\n"; return; 
         } else {
-          cout << "NO\n";
-          return;
+          char t = st.top();
+          if (s[i] == ')' && t == '(' || s[i] == ']' && t == '[' || s[i] == '}' && t == '{') {
+            st.pop();
+          } else {
+            cout << "NO\n";
+            return; 
+          }
         }
       }
     }
-  }
-  if (st.empty()) {
-    cout << "YES\n";
-  } else {
-    cout <<"NO\n";
-  }
+    if(st.empty()) {
+        cout << "YES\n";
+    } else {
+      cout << "NO\n";
+    }
 }
 
 int main() {
