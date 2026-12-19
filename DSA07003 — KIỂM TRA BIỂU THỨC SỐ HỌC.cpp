@@ -55,25 +55,26 @@
 #include <string>
 using namespace std;
 
-void solve() {
+void solve(string s) {
   // Write your solution here!
-  string s;
-  cin.ignore();
-  getline(cin, s);
-  bool has0p;
   stack<char> st;
   for (int i = 0; i < s.size(); i++) {
     if (s[i] != ')') {
       st.push(s[i]);
     } else {
-    has0p = false;
-    char t = st.top();
-      while (!st.empty() && t != '(') {
-        if (t == '+' || t == '-' || t == '*' || t == '/') has0p = true;
-        t = st.top();
+      bool hasOp = false;
+      while (!st.empty() && st.top() != '(') {
+        char top = st.top();
         st.pop();
+        if (top == '+' || top == '-' || top == '*' || top == '/')
+          hasOp = true;
       }
-    if(has0p == false) {cout << "Yes\n"; return;}
+      if (!st.empty())
+        st.pop();
+      if (!hasOp) {
+        cout << "Yes\n";
+        return;
+      }
     }
   }
   cout << "No\n";
@@ -84,8 +85,11 @@ int main() {
   cin.tie(NULL);
   int t = 1;
   if (cin >> t) {
+    cin.ignore();
     while (t--) {
-      solve();
+        string s; 
+        getline(cin, s);
+      solve(s);
     }
   }
   return 0;
