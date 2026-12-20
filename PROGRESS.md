@@ -1,7 +1,7 @@
 # Bảng Tiến Độ Ôn Thi DSA (Mục tiêu 05/12: 2–3 AC)
 
-## Tiến độ: `[███████████████░░░░░]` **76.2%** (32/42 bài)
-- **Bài tiếp theo cần làm:** #33 `DSA07004` — ĐẾM SỐ DẤU NGOẶC ĐỔI CHIỀU
+## Tiến độ: `[████████████████░░░░]` **78.6%** (33/42 bài)
+- **Bài tiếp theo cần làm:** #34 `DSA07013` — TÍNH GIÁ TRỊ BIỂU THỨC HẬU TỐ - 1
 
 | # | Xong | Mã bài | Tên bài trên Code PTIT | Chủ đề | Ngày AC |
 | :-: | :-: | :--- | :--- | :--- | :-: |
@@ -37,7 +37,7 @@
 | 30 | ✅ | [DSA07002](https://code.ptit.edu.vn/submit/DSA07002) | NGĂN XẾP 2 | 4. Stack & Queue | 09/12 |
 | 31 | ✅ | [DSA07110](https://code.ptit.edu.vn/submit/DSA07110) | KIỂM TRA DÃY NGOẶC ĐÚNG | 4. Stack & Queue | 16/12 |
 | 32 | ✅ | [DSA07003](https://code.ptit.edu.vn/submit/DSA07003) | KIỂM TRA BIỂU THỨC SỐ HỌC | 4. Stack & Queue | 19/12 |
-| 33 | ⬜ | [DSA07004](https://code.ptit.edu.vn/submit/DSA07004) | ĐẾM SỐ DẤU NGOẶC ĐỔI CHIỀU | 4. Stack & Queue | — |
+| 33 | ✅ | [DSA07004](https://code.ptit.edu.vn/submit/DSA07004) | ĐẾM SỐ DẤU NGOẶC ĐỔI CHIỀU | 4. Stack & Queue | 20/12 |
 | 34 | ⬜ | [DSA07013](https://code.ptit.edu.vn/submit/DSA07013) | TÍNH GIÁ TRỊ BIỂU THỨC HẬU TỐ - 1 | 4. Stack & Queue | — |
 | 35 | ⬜ | [DSA07027](https://code.ptit.edu.vn/submit/DSA07027) | PHẦN TỬ BÊN PHẢI ĐẦU TIÊN LỚN HƠN | 4. Stack & Queue | — |
 | 36 | ⬜ | [DSA08001](https://code.ptit.edu.vn/submit/DSA08001) | CẤU TRÚC DỮ LIỆU HÀNG ĐỢI 1 | 4. Stack & Queue | — |
