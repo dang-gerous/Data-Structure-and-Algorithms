@@ -38,7 +38,7 @@ void solve() {
     // monotonic stack: increasing/ decreasing order
     int n; 
     cin >> n; 
-    vector<int> ans(n);
+    vector<int> ans(n, -1);
     vector<int> a(n);
     for(int i = 0; i < n; i++) cin >> a[i];
     stack<int> st;
