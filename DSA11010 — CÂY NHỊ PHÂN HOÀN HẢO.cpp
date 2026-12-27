@@ -34,47 +34,46 @@
 #include <iostream>
 #include <queue>
 #include <unordered_map>
-#include <utility>
 using namespace std;
 
 struct Node {
-    int val;
-    Node *left = NULL, *right = NULL;
+    int val; 
+    Node* left = NULL; Node* right= NULL; 
     Node(int v) : val(v) {}
 };
 
 void solve() {
-    // Tự code lời giải của bạn tại đây:
     int n; 
     cin >> n; 
+    unordered_map<int, Node*> mp;
     Node* root = NULL;
-    unordered_map<int, class Node*> mp; 
     for(int i = 0; i < n; i++) {
         int u, v; char x; 
         cin >> u >> v >> x; 
         if(!mp[u]) mp[u] = new Node(u);
-        if(!mp[v]) mp[v]= new Node(v);
+        if(!mp[v]) mp[v] = new Node(v);
         if(root == NULL) root = mp[u];
         if(x == 'L') mp[u]->left = mp[v];
         else mp[u]->right = mp[v];
     }
     queue<pair<int, Node*>> q; 
     q.push({0, root});
-    bool ok = true;
     int leafLevel = -1; 
+    bool ok = true; 
     while(!q.empty()) {
-        int lv = q.front(). first;
+        int lv = q.front().first; 
         Node* curr = q.front().second;
         q.pop();
         if(curr->left == NULL && curr->right == NULL) {
-            if(leafLevel == -1) leafLevel = lv; 
+            if(leafLevel == -1) leafLevel = lv;
             else if (leafLevel != lv) {
                 cout << "No\n";
                 return; 
             }
         }
-        if((curr->left == NULL) != (curr->right == NULL))  {
+        if((curr->left == NULL) != (curr->right == NULL)) {
             cout << "No\n";
+            ok = false; 
             return;
         }
         if(curr->left != NULL) q.push({lv + 1, curr->left});
