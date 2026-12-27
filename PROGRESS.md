@@ -1,7 +1,7 @@
 # Bảng Tiến Độ Ôn Thi DSA (Mục tiêu 05/12: 2–3 AC)
 
-## Tiến độ: `[███████████████████░]` **95.2%** (40/42 bài)
-- **Bài tiếp theo cần làm:** #41 `DSA11010` — CÂY NHỊ PHÂN HOÀN HẢO
+## Tiến độ: `[████████████████████]` **97.6%** (41/42 bài)
+- **Bài tiếp theo cần làm:** #42 `DSA11001` — CÂY BIỂU THỨC 1
 
 | # | Xong | Mã bài | Tên bài trên Code PTIT | Chủ đề | Ngày AC |
 | :-: | :-: | :--- | :--- | :--- | :-: |
@@ -45,5 +45,5 @@
 | 38 | ✅ | [DSA08017](https://code.ptit.edu.vn/submit/DSA08017) | SỐ LỘC PHÁT 1 | 4. Stack & Queue | 23/12 |
 | 39 | ✅ | [DSA11004](https://code.ptit.edu.vn/submit/DSA11004) | DUYỆT CÂY THEO MỨC | 5. Cây nhị phân | 26/12 |
 | 40 | ✅ | [DSA11008](https://code.ptit.edu.vn/submit/DSA11008) | KIỂM TRA NODE LÁ | 5. Cây nhị phân | 26/12 |
-| 41 | ⬜ | [DSA11010](https://code.ptit.edu.vn/submit/DSA11010) | CÂY NHỊ PHÂN HOÀN HẢO | 5. Cây nhị phân | — |
+| 41 | ✅ | [DSA11010](https://code.ptit.edu.vn/submit/DSA11010) | CÂY NHỊ PHÂN HOÀN HẢO | 5. Cây nhị phân | 27/12 |
 | 42 | ⬜ | [DSA11001](https://code.ptit.edu.vn/submit/DSA11001) | CÂY BIỂU THỨC 1 | 5. Cây nhị phân | — |
